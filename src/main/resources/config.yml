@@ -1,0 +1,56 @@
+# InfinityWeapons v3.0.0 (Season 2) Configuration
+# Edit values directly in plugins/InfinityWeapons/config.yml and restart (or use admin commands in-game).
+
+rod-cooldowns-ticks:
+  stabshot: 600   # 30 seconds
+  nuke: 900       # 45 seconds
+  dog: 1200       # 60 seconds
+  wither: 1600    # 80 seconds
+
+rod-impact-delay-ticks: 20
+dog-cannon-wolves: 25
+wither-cannon-waves: 5
+
+bossbar:
+  god-mace-seconds: 600     # 10 minutes
+  crafted-op-seconds: 90    # 1m30s tracker when any OP weapon is crafted
+
+anti-farm:
+  same-victim-cooldown-seconds: 10800  # 3 hours between kills on the SAME player (0s on different players)
+
+combat-tag-seconds: 30
+bounty-killstreak: 3
+
+# Kill escalation: required_kills = base + (active_op_copies * step)
+# God Mace is always strictly 1 copy.
+kill-requirements:
+  mace:
+    base: 20
+    step: 0
+  sword:
+    base: 10
+    step: 5
+  axe:
+    base: 10
+    step: 5
+  trident:
+    base: 10
+    step: 5
+  bow:
+    base: 10
+    step: 5
+  crossbow:
+    base: 10
+    step: 5
+  spear:
+    base: 10
+    step: 5
+  pickaxe:
+    base: 3
+    step: 2
+  shovel:
+    base: 3
+    step: 2
+  fishing_rod:
+    base: 3
+    step: 3
